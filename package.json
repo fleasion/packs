@@ -1,0 +1,11 @@
+{
+  "name": "fleasion-packs",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "check": "MODE=check bun scripts/add-pack.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
+  }
+}

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Problems with the Fleasion app
+    url: https://github.com/fleasion/Fleasion/issues
+    about: Bugs and requests for the app itself go to the main repository.
+  - name: Help and chat
+    url: https://discord.gg/hXyhKehEZF
+    about: The Fleasion Discord is the fastest place to get help.
+  - name: Problems with the website
+    url: https://github.com/fleasion/fleasion.github.io/issues
+    about: Anything about fleasion.github.io other than the packs.
